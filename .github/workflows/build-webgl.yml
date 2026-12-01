@@ -33,7 +33,7 @@ jobs:
       id-token: write
     uses: VaultLearningGames/vault-publisher/.github/workflows/publish-preview.yml@v1
     with:
-      game: airborne
+      game: bugbus-prototype
       artifact: ${{ needs.build.outputs.artifact }}
 
   remove-preview:
@@ -43,7 +43,7 @@ jobs:
       id-token: write
     uses: VaultLearningGames/vault-publisher/.github/workflows/publish-preview.yml@v1
     with:
-      game: airborne
+      game: bugbus-prototype
 
   # Legacy DoIT deploy: https://fielddaylab.wisc.edu/play/bugbus-prototype/ci/<branch>/
   doit:
