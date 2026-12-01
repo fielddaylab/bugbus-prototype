@@ -3,7 +3,7 @@ name: Bug Bus Prototype Build
 # One Unity build, deployed independently to:
 #   - the Vault staging CDN: https://cdn.vaultlearninggames-staging.org/fielddaylab/bugbus-prototype/<branch>/
 #   - the DoIT server (legacy; delete the `doit` job when DoIT is retired)
-# The two deploys don't depend on each other. Deleting a branch removes its CDN preview.
+# The two deploys don't depend on each other. Deleting a branch removes its CDN preview. 
 on:
    push:
    delete:
